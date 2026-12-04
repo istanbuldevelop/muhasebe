@@ -1,10 +1,10 @@
 {
-  "version": "2.0.2",
+  "version": "9.9.9",
   "updatePolicy": "optional",
-  "minSupportedVersion": "2.0.2",
+  "minSupportedVersion": "9.9.9",
   "releaseNotes": "⚠️ 10 kata kadar daha hafif ve daha hızlı.",
   "announcement": "",
-  "disabled": false,
+  "disabled": true,
   "disabledMessage": "Lisans süreniz dolmuştur.",
   "disabledVersions": ["9.9.9"],
   "downloadUrl": "https://raw.githubusercontent.com/istanbuldevelop/muhasebe/refs/heads/main/Baskul-2.0.2.zip"
